@@ -1,0 +1,26 @@
+{
+  "products": [
+    {
+      "id": "2",
+      "name": "Large Fries",
+      "quantity": 0,
+      "category": "Fries",
+      "price": 90
+    },
+    {
+      "id": "3",
+      "name": "Large Water",
+      "quantity": 0,
+      "category": "Water",
+      "price": 20
+    },
+    {
+      "id": "4",
+      "name": "Medium Burger",
+      "quantity": 0,
+      "category": "Burger",
+      "price": 120
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
